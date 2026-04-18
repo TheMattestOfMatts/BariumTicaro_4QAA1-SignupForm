@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup Form</title>
+  <link rel="stylesheet" href="style.css"> <!-- link to the CSS file for styling -->
+</head>
+<body>
+  <h1>Signup Page</h1>
+  <form id="signupForm" onsubmit="return validateForm()" novalidate> <!-- use onsubmit to trigger validation function and novalidate to prevent default HTML5 validation so we can provide custom error messages and control the validation process -->
+    <!-- Purpose: Validates signup form inputs for a climate action website -->
+    <!-- Author: Matt Villanueva Ticaro -->
+    <!-- Date: 4/17-18/2026 -->
+
+    <!-- Website Picture -->
+    <div class="hero">
+      <img src="formPicture.jpg" alt="Climate Action Image"> <!-- picture to enhance the form -->
+
+      <div class="overlay"></div>
+
+        <div class="hero-text">
+          <h1>Youth Rising for Climate Action</h1>
+          <p>
+            The power to change the future is in the hands of the youth. Every action taken today builds a greener and more sustainable tomorrow.
+          </p>
+      </div>
+    </div>
+
+    <!-- Personal Information -->
+    <label for="fullName">Full Name:</label><!-- collect user's full name for personalization and account identification -->
+    <input type="text" id="fullName">
+    <span id="nameError"></span><br><!-- error message for full name -->
+
+    <label for="birthdate">Birthdate:</label><!-- collect user's birthdate for age verification -->
+    <input type="date" id="birthdate">
+    <span id="birthError"></span><br><!-- error message for birthdate -->
+
+    <label>Sex:</label>
+    <input type="radio" name="sex" value="Male"> Male <br> <!-- collect user's sex -->
+    <input type="radio" name="sex" value="Female"> Female <!-- collect user's sex -->
+    <span id="sexError"></span><br> <!-- error message for sex -->
+
+    <label for="email">Email:</label> <!-- collect user's email for account communication and password recovery -->
+    <input type="email" id="email">
+    <span id="emailError"></span><br> <!-- error message for email -->
+
+    <!-- Account Details -->
+    <label for="username">Username:</label> <!-- collect user's desired username for account identification -->
+    <input type="text" id="username">
+    <span id="userError"></span><br> <!-- error message for username -->
+
+    <label for="password">Password:</label> <!-- collect user's desired password for account security -->
+    <input type="password" id="password">
+    <span id="passError"></span><br> <!-- error message for password -->
+
+    <label for="confirmPassword">Confirm Password:</label> <!-- collect user's password confirmation to ensure they entered their desired password correctly -->
+    <input type="password" id="confirmPassword">
+    <span id="confirmError"></span><br> <!-- error message for password confirmation -->
+
+    <!-- Topic Questions about Climate Actions -->
+    <!-- Dropdown -->
+    <label for="favAction">Which climate action interests you most?</label> <!-- ask user to select their preferred climate action -->
+    <select id="favAction">
+      <option value="">-- choose --</option>
+      <option value="Tree Planting">Tree Planting</option>
+      <option value="Reducing Plastic">Reducing Plastic</option>
+      <option value="Saving Energy">Saving Energy</option>
+      <option value="Climate Awareness">Climate Awareness</option>
+    </select>
+    <span id="dropdownError"></span><br> <!-- error message for dropdown -->
+
+    <!-- Checkbox list -->
+    <label>Which eco-friendly habits do you practice?</label><br> <!-- ask user to select their practiced eco-friendly habits -->
+    <input type="checkbox" name="habits" value="Recycling"> Recycling<br>
+    <input type="checkbox" name="habits" value="Using Reusable Bags"> Using Reusable Bags<br>
+    <input type="checkbox" name="habits" value="Saving Electricity"> Saving Electricity
+    <span id="checkboxError"></span><br> <!-- error message for checkboxes -->
+
+    <!-- Third question (radio buttons) -->
+    <label>How often do you take climate action?</label><br> <!-- ask user to select how often they take climate action to encourage reflection on their current level of engagement and promote further involvement -->
+    <input type="radio" name="frequency" value="Daily"> Daily<br>
+    <input type="radio" name="frequency" value="Weekly"> Weekly<br>
+    <input type="radio" name="frequency" value="Rarely"> Rarely
+    <span id="frequencyError"></span><br> <!-- error message for frequency -->
+
+    <!-- Submit -->
+    <button type="submit">Join the climate action movement!</button> <!-- submit button for the form -->
+    <p id="successMessage"></p> <!-- success message for form submission -->
+
+    <!-- Homepage Link -->
+    <p><a href="https://themattestofmatts.github.io/BariumTicaro_2QProj_FinalProject/index.html">Back to Homepage</a></p> <!-- link to return to the homepage -->
+  </form>
+
+  <script src="script.js"></script> <!-- link to the JavaScript file for form validation -->
+</body>
+</html>

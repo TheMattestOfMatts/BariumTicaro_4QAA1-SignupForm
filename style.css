@@ -1,0 +1,134 @@
+/* Purpose: Validates signup form inputs for a climate action website */
+/* Author: Matt Villanueva Ticaro */
+/* Date: 4/17-18/2026 */
+
+/* form container */
+form { /* styles the form container to be centered, with a light green background, rounded corners, and a subtle shadow for a card-like appearance */
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #e6f0eb; /* light green like cards */
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-family: 'Open Sans', sans-serif;
+}
+/* image styling */
+.hero { /* styles the hero section to be a fixed height, with relative positioning to allow for absolute positioning of the overlay and text, and uses flexbox to center the content */
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* the image */
+.hero img { /* styles the hero image to cover the entire container and maintain aspect ratio for a polished look */
+  height: 400px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* dark overlay */
+.overlay { /* styles the dark overlay to cover the entire image with a semi-transparent black background to enhance text readability */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* text in img */
+.hero-text { /* styles the text overlay to be centered, white, and with a higher z-index to ensure it appears above the image and overlay */
+  position: absolute;
+  color: white;
+  z-index: 1;
+  max-width: 700px;
+  text-shadow: 2px 2px 8px black;
+}
+
+/* heading */
+h1 { /* styles the heading to be centered, with a main green color, and a clean sans-serif font for a modern look */
+  text-align: center;
+  color: #2a7f62; /* main green */
+  margin-bottom: 20px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* labels */
+label { /* styles the labels to be block elements with spacing above, a bold weight, and a darker green color for readability */
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #1f4d3a;
+}
+
+/* inputs + select */
+input[type="text"], /* styles text inputs, password inputs, email inputs, date inputs, and select dropdowns to be full width with padding, rounded borders, and a light green border for a cohesive look */
+input[type="password"],
+input[type="email"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #a3c1b0;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* radio + checkbox aligned nicely */
+input[type="radio"], /* styles radio buttons and checkboxes to have a small margin to the right for better spacing between the input and its label */
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+/* spacing for inline options */
+.option-group { /* adds a margin-top to groups of inline options (like checkboxes and radio buttons) to create separation from the previous element */
+  margin-top: 5px;
+}
+
+/* error messages */
+span { /* styles error messages to be red, smaller in size, and with a margin above for spacing */
+  color: #b00020;
+  font-size: 0.85rem;
+  margin-top: 3px;
+  display: block;
+}
+
+/* submit button*/
+button { /* styles the submit button to have a prominent orange color, rounded shape, and a hover effect for interactivity */
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: #f4a261; /* orange accent */
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+}
+
+/* hover */
+button:hover { /* changes the background color of the button to a darker orange when hovered to provide visual feedback and enhance user experience */
+  background-color: #e07b3f;
+}
+
+/* success message */
+#successMessage { /* styles the success message to be green, bold, and centered to clearly indicate successful form submission */
+  color: #2a7f62;
+  font-weight: 600;
+  margin-top: 10px;
+  text-align: center;
+}
